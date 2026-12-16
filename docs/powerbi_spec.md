@@ -190,7 +190,7 @@ Weeks that are not yet complete must stay visible but greyed. Hiding them would 
 | Bottom-left | Matrix | Rows `DQResults[rule_id]`; columns `DQResults[checked_at]` (date); values: latest `status`, conditionally coloured: fail red, warn amber, pass grey |
 | Bottom-right | Bar | `Quarantine[reason]` by count, last 7 days |
 
-## 6. Interview notes
+## 6. Design notes
 
 - **Why Import and not DirectQuery?** Cost and control. DirectQuery turns every slicer click into a billed BigQuery job. The aggregates are small, so Import keeps the free tier safe.
 - **Why no `fact_complaint` in the model?** No visual needs complaint-level rows. Leaving it out keeps the model small and avoids a 20M-row refresh.

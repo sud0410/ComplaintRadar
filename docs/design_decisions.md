@@ -1,6 +1,6 @@
 # Design decisions, phases 3–8
 
-Each section covers what was built, the decision, the alternatives I rejected and why, and three interview questions. For Phase 1 see [phase1_exploration.md](phase1_exploration.md); for Phase 2 see [setup.md](setup.md).
+Each section covers what was built, the decisions, and the alternatives I rejected and why. For Phase 1 see [phase1_exploration.md](phase1_exploration.md); for Phase 2 see [setup.md](setup.md).
 
 ---
 
@@ -23,11 +23,6 @@ Each section covers what was built, the decision, the alternatives I rejected an
 | Everything inside `BEGIN TRANSACTION … EXCEPTION … ROLLBACK` | Separate statements | A failure halfway can't leave raw updated while staging isn't. Re-running the batch is then a no-op. |
 | Raw columns stored as STRING, typed in staging | Typing on load | Raw keeps exactly what was published, so a type change at the source can't fail the load and lose data. |
 | Load jobs from Parquet | Streaming inserts | Load jobs are free and atomic, and leave no streaming buffer that blocks DML. |
-
-**Interview questions:**
-1. A re-run of the same month must not create duplicates. Walk through exactly which mechanism prevents it in raw, staging and status history.
-2. Why compute the row hash in SQL rather than in the Python loader, and what would the failure look like if the two sources normalised a field differently?
-3. The backfill defaults to loading one month. What are you measuring after that month, and what would make you shorten the history?
 
 ---
 
@@ -52,11 +47,6 @@ Each section covers what was built, the decision, the alternatives I rejected an
 | `max_active_runs=1` | Parallel runs | Daily windows overlap by 89 days, so two runs at once would race on the same rows. |
 | `is_complete` flag on weekly aggregates (21-day lag) | Hiding recent weeks | Recent weeks stay visible but are marked. Detection and the dashboard read the flag. |
 | Daily arrival snapshot | Nothing | The bulk file only shows the latest state, so the real publication lag can only be measured from now on. This builds the evidence. |
-
-**Interview questions:**
-1. Your DQ operator fails without retry on an `error` rule but the extract task retries 2 times. Why the difference?
-2. A complaint changes product group from "Debt collection" to "Credit reporting". Trace what happens in raw, staging, status history, fact and the weekly aggregates.
-3. How would you know if 90 days is still too short a reload window a year from now?
 
 ---
 
@@ -83,11 +73,6 @@ Each section covers what was built, the decision, the alternatives I rejected an
 | min_ratio 1.5 as well as z | z alone | On huge series a +3% wobble is a big z but not news. The ratio makes the alert mean "materially more". |
 | Each product scored separately | One model over all products | Credit reporting is 91% of 2026 volume and would drown every other product. |
 | Response scored by open share at a fixed age vs peers | Mean days-to-close | There is no response-date field. A fixed age makes old and new cohorts comparable, and the peer comparison removes CFPB-wide processing slowdowns. |
-
-**Interview questions:**
-1. Why median/MAD and not mean/SD? Give a concrete series where the SD-based detector misses a spike.
-2. What happens to your z-score when MAD is zero, and why is √expected a defensible floor?
-3. Industry-wide, credit reporting complaints jump 40% in one week. Walk through why your detector does or does not flag each bureau.
 
 ---
 
@@ -120,11 +105,6 @@ Each section covers what was built, the decision, the alternatives I rejected an
 | Threshold chosen on the tune split under an alert budget (≤ 20/week) | Picking the best test result | Picking on the test split is overfitting to 10 data points. |
 | 18 actions, every URL checked | 25+ actions found by search | The brief forbids invented actions. Each row was taken from the CFPB's own enforcement listing. |
 
-**Interview questions:**
-1. Your model is below its chance rate. What does that mean, and why is it still worth shipping as a monitoring tool?
-2. Why can't you backtest the response-time detector on this file? What would you need to collect to make it possible?
-3. Enforcement actions are an imperfect ground truth. Name two better (or complementary) ways to judge whether the alerts are useful.
-
 ---
 
 ## Phase 7: API, dashboard spec, weekly summary
@@ -150,11 +130,6 @@ Each section covers what was built, the decision, the alternatives I rejected an
 | Volume and response alerts listed separately in the template | One list ranked by score | The two scores are on different scales. A single ranking always puts the response z-scores first. |
 | Power BI Import mode, no complaint-level table | DirectQuery | With DirectQuery every slicer click would be a billed BigQuery job. |
 
-**Interview questions:**
-1. How does your summary validator decide a number is "supported", and what kind of false statement could still pass it?
-2. Why does the API have a local backend at all? What does it let you test that the BigQuery backend doesn't?
-3. Why Import mode in Power BI, and what would make you switch to DirectQuery?
-
 ---
 
 ## Phase 8: README and cleanup
@@ -165,7 +140,3 @@ Each section covers what was built, the decision, the alternatives I rejected an
 - Lint config: `E501` is left to the formatter, and `pandas-stubs` was dropped (too many false positives on DataFrame code).
 - `results/` is committed, so the numbers can be checked without running anything.
 
-**Interview questions:**
-1. Which numbers in this README were measured, and how would a reviewer reproduce each one?
-2. What are the three most important limitations of this project, and which one would you fix first?
-3. If this ran in production for a year, what would you monitor to know that the detector itself has gone stale?
