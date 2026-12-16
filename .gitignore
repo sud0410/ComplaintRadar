@@ -10,3 +10,9 @@ service-account*.json
 __pycache__/
 .venv/
 .pytest_cache/
+# airflow / tooling
+logs/
+secrets/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/

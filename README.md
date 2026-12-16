@@ -15,13 +15,34 @@ Intended users: consumer groups, journalists, and bank risk/compliance teams.
 | Phase | Scope | Status |
 |---|---|---|
 | 1 | Data exploration, cost estimate, schema proposal | ✅ done ([details](docs/phase1_exploration.md)) |
-| 2 | Repo setup, Docker, CI | ⏳ next |
-| 3 | Backfill and raw layer | |
+| 2 | Repo setup, Docker, CI | ✅ done ([setup](docs/setup.md)) |
+| 3 | Backfill and raw layer | ⏳ next |
 | 4 | Daily DAG, data quality, marts | |
 | 5 | Detection | |
 | 6 | Backtest | |
 | 7 | API, dashboard spec, weekly summary | |
 | 8 | README and cleanup | |
+
+## Setup
+
+Full instructions: [docs/setup.md](docs/setup.md) (GCP project, least-privilege service account, budget alert).
+
+```bash
+cp .env.example .env      # fill in project id, key path (outside the repo), JWT secret
+make install && make check  # lint + mypy + unit tests; no cloud credentials needed
+make up                   # Airflow 3.4.1 at http://localhost:8080 (LocalExecutor, Postgres)
+make smoke                # settings check + free BigQuery dry run
+```
+
+### Repo layout
+| Path | Purpose |
+|---|---|
+| `src/complaintradar/` | Python package: `config` (env settings), `logs` (JSON logging), `bq` (query guardrail), `orchestration` (task defaults) |
+| `dags/` | Airflow DAGs |
+| `tests/unit`, `tests/dags` | unit tests; DAG integrity (retries + timeouts on every task) |
+| `docker/airflow/Dockerfile`, `docker-compose.yml` | local Airflow stack |
+| `.github/workflows/ci.yml` | lint, mypy, tests on 3.11/3.12; Airflow image build + DAG integrity; secret scan |
+| `exploration/`, `docs/` | Phase 1 profiling scripts and write-ups |
 
 ## Phase 1 results
 

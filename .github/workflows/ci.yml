@@ -1,0 +1,65 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint-test:
+    name: lint + unit tests (py${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy
+      # No cloud credentials exist in CI; integration tests are excluded by marker.
+      - run: pytest -m "not integration"
+
+  airflow-image:
+    name: airflow image + DAG integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t complaintradar-airflow:ci -f docker/airflow/Dockerfile .
+      - name: DAG integrity inside the real Airflow image
+        run: |
+          docker run --rm -v "$PWD:/repo:ro" -w /repo \
+            -e AIRFLOW__CORE__LOAD_EXAMPLES=false \
+            complaintradar-airflow:ci \
+            bash -c "pip install --quiet pytest && python -m pytest -q -p no:cacheprovider tests"
+      - name: Validate docker-compose.yml with dummy env
+        run: |
+          cp .env.example .env
+          touch /tmp/dummy-key.json
+          sed -i 's#^GCP_SA_KEY_PATH=.*#GCP_SA_KEY_PATH=/tmp/dummy-key.json#' .env
+          docker compose config --quiet
+
+  secrets-scan:
+    name: secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
