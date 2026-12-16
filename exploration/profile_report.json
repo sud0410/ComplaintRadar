@@ -1,0 +1,1470 @@
+{
+ "file": "data/bulk/complaints.csv.zip",
+ "columns": [
+  "Date received",
+  "Product",
+  "Sub-product",
+  "Issue",
+  "Sub-issue",
+  "Company public response",
+  "Company",
+  "State",
+  "ZIP code",
+  "Tags",
+  "Submitted via",
+  "Date sent to company",
+  "Company response to consumer",
+  "Timely response?",
+  "Complaint ID"
+ ],
+ "rows": 19870247,
+ "bad_width_rows": 0,
+ "seconds": 167.6,
+ "date_received_min": "2011-12-01",
+ "date_received_max": "2026-12-15",
+ "null_counts": {
+  "Tags": 19019046,
+  "Company public response": 8833866,
+  "Sub-issue": 958270,
+  "State": 64464,
+  "ZIP code": 4404,
+  "Sub-product": 235275,
+  "Company response to consumer": 21,
+  "Issue": 6
+ },
+ "max_bytes": {
+  "Date received": 10,
+  "Product": 76,
+  "Sub-product": 48,
+  "Issue": 80,
+  "Sub-issue": 145,
+  "Company public response": 119,
+  "Company": 88,
+  "State": 36,
+  "ZIP code": 5,
+  "Submitted via": 11,
+  "Date sent to company": 10,
+  "Company response to consumer": 31,
+  "Timely response?": 3,
+  "Complaint ID": 8,
+  "Tags": 29
+ },
+ "avg_bytes": {
+  "Date received": 10.0,
+  "Product": 47.94,
+  "Sub-product": 16.58,
+  "Issue": 38.72,
+  "Sub-issue": 37.18,
+  "Company public response": 52.27,
+  "Company": 27.71,
+  "State": 2.0,
+  "ZIP code": 5.0,
+  "Tags": 0.62,
+  "Submitted via": 3.14,
+  "Date sent to company": 10.0,
+  "Company response to consumer": 25.29,
+  "Timely response?": 2.99,
+  "Complaint ID": 7.68
+ },
+ "total_csv_field_bytes": 5705331788,
+ "complaint_id": {
+  "duplicates": 0,
+  "non_integer": 0,
+  "max": 35542351
+ },
+ "bad_dates": {},
+ "sample_bad_dates": {},
+ "date_sent_before_received": 7050,
+ "sent_lag_days": {
+  "0": 18718302,
+  "15-60": 189490,
+  "4-14": 410796,
+  ">60": 18294,
+  "3": 79440,
+  "1": 334441,
+  "2": 112434,
+  "neg": 7050
+ },
+ "per_year": {
+  "2011": 2536,
+  "2012": 72368,
+  "2013": 108214,
+  "2014": 152908,
+  "2015": 168272,
+  "2016": 191292,
+  "2017": 242745,
+  "2018": 257130,
+  "2019": 277239,
+  "2020": 444212,
+  "2021": 495940,
+  "2022": 800245,
+  "2023": 1292041,
+  "2024": 2734252,
+  "2025": 5442909,
+  "2026": 7187944
+ },
+ "per_month": {
+  "2011-12": 2536,
+  "2012-01": 3230,
+  "2012-02": 3509,
+  "2012-03": 6229,
+  "2012-04": 5703,
+  "2012-05": 7614,
+  "2012-06": 7841,
+  "2012-07": 6755,
+  "2012-08": 6877,
+  "2012-09": 5492,
+  "2012-10": 6741,
+  "2012-11": 6139,
+  "2012-12": 6238,
+  "2013-01": 9741,
+  "2013-02": 8349,
+  "2013-03": 8785,
+  "2013-04": 8632,
+  "2013-05": 8170,
+  "2013-06": 8035,
+  "2013-07": 9270,
+  "2013-08": 9564,
+  "2013-09": 9636,
+  "2013-10": 9240,
+  "2013-11": 9318,
+  "2013-12": 9474,
+  "2014-01": 12615,
+  "2014-02": 13046,
+  "2014-03": 13940,
+  "2014-04": 13834,
+  "2014-05": 12158,
+  "2014-06": 12508,
+  "2014-07": 13402,
+  "2014-08": 13169,
+  "2014-09": 12454,
+  "2014-10": 12882,
+  "2014-11": 11242,
+  "2014-12": 11658,
+  "2015-01": 12608,
+  "2015-02": 12656,
+  "2015-03": 14489,
+  "2015-04": 13729,
+  "2015-05": 13671,
+  "2015-06": 14502,
+  "2015-07": 15895,
+  "2015-08": 15756,
+  "2015-09": 14320,
+  "2015-10": 14879,
+  "2015-11": 12890,
+  "2015-12": 12877,
+  "2016-01": 13827,
+  "2016-02": 14131,
+  "2016-03": 16599,
+  "2016-04": 15595,
+  "2016-05": 15510,
+  "2016-06": 16054,
+  "2016-07": 16032,
+  "2016-08": 17678,
+  "2016-09": 17559,
+  "2016-10": 17788,
+  "2016-11": 15194,
+  "2016-12": 15325,
+  "2017-01": 20988,
+  "2017-02": 18078,
+  "2017-03": 19740,
+  "2017-04": 18533,
+  "2017-05": 19278,
+  "2017-06": 18546,
+  "2017-07": 20418,
+  "2017-08": 21381,
+  "2017-09": 27336,
+  "2017-10": 20444,
+  "2017-11": 18980,
+  "2017-12": 19023,
+  "2018-01": 23633,
+  "2018-02": 21959,
+  "2018-03": 23620,
+  "2018-04": 24313,
+  "2018-05": 22321,
+  "2018-06": 20092,
+  "2018-07": 20945,
+  "2018-08": 21710,
+  "2018-09": 19064,
+  "2018-10": 21883,
+  "2018-11": 19046,
+  "2018-12": 18544,
+  "2019-01": 18926,
+  "2019-02": 20194,
+  "2019-03": 23400,
+  "2019-04": 22905,
+  "2019-05": 23841,
+  "2019-06": 23335,
+  "2019-07": 25070,
+  "2019-08": 26042,
+  "2019-09": 23565,
+  "2019-10": 25624,
+  "2019-11": 22641,
+  "2019-12": 21696,
+  "2020-01": 26394,
+  "2020-02": 25079,
+  "2020-03": 29480,
+  "2020-04": 34794,
+  "2020-05": 36987,
+  "2020-06": 37888,
+  "2020-07": 40639,
+  "2020-08": 39187,
+  "2020-09": 39874,
+  "2020-10": 43975,
+  "2020-11": 41540,
+  "2020-12": 48375,
+  "2021-01": 42475,
+  "2021-02": 33262,
+  "2021-03": 41172,
+  "2021-04": 39665,
+  "2021-05": 41313,
+  "2021-06": 45732,
+  "2021-07": 45075,
+  "2021-08": 42584,
+  "2021-09": 40371,
+  "2021-10": 39295,
+  "2021-11": 39069,
+  "2021-12": 45927,
+  "2022-01": 53229,
+  "2022-02": 53185,
+  "2022-03": 61896,
+  "2022-04": 72243,
+  "2022-05": 60376,
+  "2022-06": 61869,
+  "2022-07": 64438,
+  "2022-08": 69257,
+  "2022-09": 65777,
+  "2022-10": 75791,
+  "2022-11": 77038,
+  "2022-12": 85146,
+  "2023-01": 93933,
+  "2023-02": 86539,
+  "2023-03": 110635,
+  "2023-04": 97084,
+  "2023-05": 106211,
+  "2023-06": 104424,
+  "2023-07": 106772,
+  "2023-08": 119711,
+  "2023-09": 112887,
+  "2023-10": 117419,
+  "2023-11": 113362,
+  "2023-12": 123064,
+  "2024-01": 143364,
+  "2024-02": 157614,
+  "2024-03": 177815,
+  "2024-04": 191118,
+  "2024-05": 211959,
+  "2024-06": 204165,
+  "2024-07": 232650,
+  "2024-08": 263816,
+  "2024-09": 264821,
+  "2024-10": 295871,
+  "2024-11": 287077,
+  "2024-12": 303982,
+  "2025-01": 475783,
+  "2025-02": 335235,
+  "2025-03": 396973,
+  "2025-04": 406098,
+  "2025-05": 415179,
+  "2025-06": 412157,
+  "2025-07": 473175,
+  "2025-08": 495566,
+  "2025-09": 503845,
+  "2025-10": 519778,
+  "2025-11": 496652,
+  "2025-12": 512468,
+  "2026-01": 541252,
+  "2026-02": 497113,
+  "2026-03": 614951,
+  "2026-04": 618305,
+  "2026-05": 619978,
+  "2026-06": 620899,
+  "2026-07": 670132,
+  "2026-08": 637709,
+  "2026-09": 658653,
+  "2026-10": 723647,
+  "2026-11": 735404,
+  "2026-12": 249901
+ },
+ "in_progress_by_month": {
+  "2019-10": 1,
+  "2021-09": 1,
+  "2025-09": 64,
+  "2025-10": 209,
+  "2026-04": 1,
+  "2026-06": 5,
+  "2026-07": 14,
+  "2026-08": 63,
+  "2026-09": 510,
+  "2026-10": 117331,
+  "2026-11": 348327,
+  "2026-12": 160236
+ },
+ "product_by_year": {
+  "2011": {
+   "Mortgage": 1276,
+   "Credit card": 1260
+  },
+  "2012": {
+   "Mortgage": 38107,
+   "Credit card": 15352,
+   "Bank account or service": 12210,
+   "Student loan": 2840,
+   "Consumer Loan": 1986,
+   "Credit reporting": 1873
+  },
+  "2013": {
+   "Mortgage": 49398,
+   "Credit reporting": 14380,
+   "Bank account or service": 13388,
+   "Credit card": 13105,
+   "Debt collection": 11068,
+   "Consumer Loan": 3117,
+   "Student loan": 3005,
+   "Money transfers": 559,
+   "Payday loan": 194
+  },
+  "2014": {
+   "Mortgage": 42940,
+   "Debt collection": 39032,
+   "Credit reporting": 29238,
+   "Bank account or service": 14662,
+   "Credit card": 13974,
+   "Consumer Loan": 5455,
+   "Student loan": 4282,
+   "Payday loan": 1703,
+   "Money transfers": 1169,
+   "Prepaid card": 336,
+   "Other financial service": 116,
+   "Virtual currency": 1
+  },
+  "2015": {
+   "Mortgage": 42328,
+   "Debt collection": 39565,
+   "Credit reporting": 34270,
+   "Credit card": 17297,
+   "Bank account or service": 17137,
+   "Consumer Loan": 7876,
+   "Student loan": 4501,
+   "Prepaid card": 1784,
+   "Money transfers": 1619,
+   "Payday loan": 1576,
+   "Other financial service": 312,
+   "Virtual currency": 7
+  },
+  "2016": {
+   "Credit reporting": 44080,
+   "Mortgage": 41454,
+   "Debt collection": 40334,
+   "Bank account or service": 21846,
+   "Credit card": 21064,
+   "Consumer Loan": 9582,
+   "Student loan": 8083,
+   "Money transfers": 1567,
+   "Payday loan": 1562,
+   "Prepaid card": 1250,
+   "Other financial service": 463,
+   "Virtual currency": 7
+  },
+  "2017": {
+   "Credit reporting, credit repair services, or other personal consumer reports": 73369,
+   "Debt collection": 47835,
+   "Mortgage": 30555,
+   "Student loan": 17161,
+   "Credit reporting": 16585,
+   "Credit card or prepaid card": 15401,
+   "Checking or savings account": 12763,
+   "Credit card": 7133,
+   "Bank account or service": 6955,
+   "Vehicle loan or lease": 3692,
+   "Consumer Loan": 3543,
+   "Money transfer, virtual currency, or money service": 3265,
+   "Payday loan, title loan, or personal loan": 2938,
+   "Payday loan": 493,
+   "Prepaid card": 449,
+   "Money transfers": 440,
+   "Other financial service": 165,
+   "Virtual currency": 3
+  },
+  "2018": {
+   "Credit reporting, credit repair services, or other personal consumer reports": 111596,
+   "Debt collection": 51078,
+   "Mortgage": 24563,
+   "Credit card or prepaid card": 24242,
+   "Checking or savings account": 21207,
+   "Student loan": 8769,
+   "Vehicle loan or lease": 5884,
+   "Money transfer, virtual currency, or money service": 5430,
+   "Payday loan, title loan, or personal loan": 4361
+  },
+  "2019": {
+   "Credit reporting, credit repair services, or other personal consumer reports": 138556,
+   "Debt collection": 46333,
+   "Credit card or prepaid card": 25823,
+   "Mortgage": 22700,
+   "Checking or savings account": 21734,
+   "Student loan": 7208,
+   "Vehicle loan or lease": 5485,
+   "Money transfer, virtual currency, or money service": 5082,
+   "Payday loan, title loan, or personal loan": 4318
+  },
+  "2020": {
+   "Credit reporting, credit repair services, or other personal consumer reports": 283715,
+   "Debt collection": 53868,
+   "Credit card or prepaid card": 33879,
+   "Mortgage": 24652,
+   "Checking or savings account": 24238,
+   "Money transfer, virtual currency, or money service": 8306,
+   "Vehicle loan or lease": 6970,
+   "Student loan": 4385,
+   "Payday loan, title loan, or personal loan": 4199
+  },
+  "2021": {
+   "Credit reporting, credit repair services, or other personal consumer reports": 307538,
+   "Debt collection": 70300,
+   "Credit card or prepaid card": 31822,
+   "Checking or savings account": 29556,
+   "Mortgage": 26527,
+   "Money transfer, virtual currency, or money service": 13896,
+   "Vehicle loan or lease": 7823,
+   "Payday loan, title loan, or personal loan": 4352,
+   "Student loan": 4126
+  },
+  "2022": {
+   "Credit reporting, credit repair services, or other personal consumer reports": 604181,
+   "Debt collection": 59438,
+   "Credit card or prepaid card": 39879,
+   "Checking or savings account": 37582,
+   "Mortgage": 23278,
+   "Money transfer, virtual currency, or money service": 13534,
+   "Vehicle loan or lease": 8639,
+   "Student loan": 7952,
+   "Payday loan, title loan, or personal loan": 5762
+  },
+  "2023": {
+   "Credit reporting, credit repair services, or other personal consumer reports": 644813,
+   "Credit reporting or other personal consumer reports": 402053,
+   "Debt collection": 68106,
+   "Checking or savings account": 49873,
+   "Credit card or prepaid card": 35310,
+   "Mortgage": 22853,
+   "Credit card": 21872,
+   "Money transfer, virtual currency, or money service": 13749,
+   "Vehicle loan or lease": 12794,
+   "Student loan": 10629,
+   "Payday loan, title loan, or personal loan": 4684,
+   "Payday loan, title loan, personal loan, or advance loan": 2559,
+   "Prepaid card": 2262,
+   "Debt or credit management": 484
+  },
+  "2024": {
+   "Credit reporting or other personal consumer reports": 2365584,
+   "Debt collection": 155894,
+   "Credit card": 75989,
+   "Checking or savings account": 52821,
+   "Mortgage": 21438,
+   "Money transfer, virtual currency, or money service": 16751,
+   "Student loan": 14643,
+   "Vehicle loan or lease": 13360,
+   "Payday loan, title loan, personal loan, or advance loan": 9036,
+   "Prepaid card": 6323,
+   "Debt or credit management": 2413
+  },
+  "2025": {
+   "Credit reporting or other personal consumer reports": 4810280,
+   "Debt collection": 283192,
+   "Credit card": 89978,
+   "Money transfer, virtual currency, or money service": 84619,
+   "Checking or savings account": 84195,
+   "Mortgage": 24697,
+   "Student loan": 21275,
+   "Vehicle loan or lease": 20768,
+   "Payday loan, title loan, personal loan, or advance loan": 13137,
+   "Prepaid card": 6502,
+   "Debt or credit management": 4266
+  },
+  "2026": {
+   "Credit reporting or other personal consumer reports": 6564669,
+   "Debt collection": 294902,
+   "Credit card": 95377,
+   "Checking or savings account": 87614,
+   "Money transfer, virtual currency, or money service": 38163,
+   "Mortgage": 33361,
+   "Vehicle loan or lease": 24858,
+   "Payday loan, title loan, personal loan, or advance loan": 19588,
+   "Student loan": 19140,
+   "Prepaid card": 6122,
+   "Debt or credit management": 4150
+  }
+ },
+ "distinct": {
+  "Product": 21,
+  "Sub-product": 87,
+  "Company public response": 12,
+  "Submitted via": 6,
+  "Company response to consumer": 9,
+  "Timely response?": 2,
+  "Tags": 4,
+  "State": 64,
+  "Company": 8267,
+  "Issue": 180,
+  "Sub-issue": 273
+ },
+ "values": {
+  "Product": {
+   "Credit reporting or other personal consumer reports": 14142586,
+   "Credit reporting, credit repair services, or other personal consumer reports": 2163768,
+   "Debt collection": 1260945,
+   "Mortgage": 470127,
+   "Checking or savings account": 421583,
+   "Credit card": 372401,
+   "Credit card or prepaid card": 206356,
+   "Money transfer, virtual currency, or money service": 202795,
+   "Credit reporting": 140426,
+   "Student loan": 137999,
+   "Vehicle loan or lease": 110273,
+   "Bank account or service": 86198,
+   "Payday loan, title loan, personal loan, or advance loan": 44320,
+   "Consumer Loan": 31559,
+   "Payday loan, title loan, or personal loan": 30614,
+   "Prepaid card": 25028,
+   "Debt or credit management": 11313,
+   "Payday loan": 5528,
+   "Money transfers": 5354,
+   "Other financial service": 1056,
+   "Virtual currency": 18
+  },
+  "Sub-product": {
+   "Credit reporting": 16233301,
+   "I do not know": 532403,
+   "General-purpose credit card or charge card": 410525,
+   "Checking account": 401709,
+   "": 235275,
+   "Other debt": 205899,
+   "Credit card debt": 188752,
+   "Conventional home mortgage": 143580,
+   "Loan": 94445,
+   "Domestic (US) money transfer": 90218,
+   "Federal student loan servicing": 89524,
+   "Other mortgage": 86612,
+   "Medical debt": 79507,
+   "Conventional fixed mortgage": 70591,
+   "Other personal consumer report": 67989,
+   "FHA mortgage": 66344,
+   "Mobile or digital wallet": 66299,
+   "Store credit card": 59477,
+   "Installment loan": 47974,
+   "Other (i.e. phone, health club, etc.)": 44436,
+   "Other banking product or service": 39046,
+   "Savings account": 36763,
+   "Telecommunications debt": 34058,
+   "Auto debt": 33840,
+   "Rental debt": 32332,
+   "Credit card": 28626,
+   "Private student loan": 26193,
+   "Conventional adjustable mortgage (ARM)": 25380,
+   "Non-federal student loan": 25160,
+   "VA mortgage": 24652,
+   "Virtual currency": 23270,
+   "Payday loan": 21233,
+   "Medical": 21143,
+   "General-purpose prepaid card": 20069,
+   "International money transfer": 18342,
+   "Other type of mortgage": 18155,
+   "Other bank product/service": 17822,
+   "Vehicle loan": 17769,
+   "Payday loan debt": 17289,
+   "Personal line of credit": 16616,
+   "Lease": 15782,
+   "Home equity loan or line of credit (HELOC)": 15187,
+   "Government benefit card": 14866,
+   "Home equity loan or line of credit": 11622,
+   "Credit repair services": 9659,
+   "Mortgage debt": 8719,
+   "CD (Certificate of Deposit)": 8300,
+   "Debt settlement": 7423,
+   "Private student loan debt": 6329,
+   "Federal student loan debt": 6213,
+   "Title loan": 6072,
+   "Reverse mortgage": 5500,
+   "Mortgage": 4807,
+   "Auto": 3748,
+   "Gift card": 3722,
+   "(CD) Certificate of deposit": 3416,
+   "Money order, traveler's check or cashier's check": 2869,
+   "Vehicle lease": 2654,
+   "Federal student loan": 2473,
+   "Payroll card": 2470,
+   "Check cashing service": 2376,
+   "General purpose card": 1752,
+   "Foreign currency exchange": 1519,
+   "Traveler's check or cashier's check": 983,
+   "Manufactured home loan": 945,
+   "Money order": 919,
+   "USDA mortgage": 898,
+   "Other advances of future income": 822,
+   "Refund anticipation check": 695,
+   "Second mortgage": 662,
+   "Cashing a check without an account": 625,
+   "Earned wage access": 482,
+   "Mobile wallet": 418,
+   "Mortgage modification or foreclosure avoidance": 410,
+   "Gift or merchant card": 402,
+   "Government benefit payment card": 389,
+   "Pawn loan": 312,
+   "Check cashing": 266,
+   "ID prepaid card": 207,
+   "Other special purpose card": 191,
+   "Student loan debt relief": 162,
+   "Credit repair": 102,
+   "Traveler\u2019s/Cashier\u2019s checks": 88,
+   "Tax refund anticipation loan or check": 64,
+   "Student prepaid card": 60,
+   "Transit card": 37,
+   "Electronic Benefit Transfer / EBT card": 12
+  },
+  "Company public response": {
+   "Company has responded to the consumer and the CFPB and chooses not to provide a public response": 10662382,
+   "": 8833866,
+   "Company believes it acted appropriately as authorized by contract or law": 249154,
+   "Company chooses not to provide a public response": 52473,
+   "Company disputes the facts presented in the complaint": 17632,
+   "Company believes the complaint is the result of a misunderstanding": 14610,
+   "Company believes complaint caused principally by actions of third party outside the control or direction of the company": 9332,
+   "Company believes the complaint provided an opportunity to answer consumer's questions": 9056,
+   "Company can't verify or dispute the facts in the complaint": 8289,
+   "Company believes complaint is the result of an isolated error": 7295,
+   "Company believes complaint represents an opportunity for improvement to better serve consumers": 6025,
+   "Company believes complaint relates to a discontinued policy or procedure": 133
+  },
+  "Submitted via": {
+   "Web": 19226564,
+   "Referral": 282070,
+   "Phone": 223548,
+   "Postal mail": 111998,
+   "Fax": 25644,
+   "Email": 423
+  },
+  "Company response to consumer": {
+   "Closed with explanation": 12337166,
+   "Closed with non-monetary relief": 6599077,
+   "In progress": 626762,
+   "Closed with monetary relief": 229061,
+   "Untimely response": 37378,
+   "Closed without relief": 17867,
+   "Closed": 17611,
+   "Closed with relief": 5304,
+   "": 21
+  },
+  "Timely response?": {
+   "Yes": 19753677,
+   "No": 116570
+  },
+  "Tags": {
+   "": 19019046,
+   "Servicemember": 539227,
+   "Older American": 250563,
+   "Older American, Servicemember": 61411
+  },
+  "State": {
+   "TX": 2793878,
+   "FL": 2732690,
+   "CA": 1942640,
+   "GA": 1460579,
+   "NY": 1129063,
+   "IL": 840222,
+   "PA": 757241,
+   "NC": 693687,
+   "NJ": 627014,
+   "AL": 497807,
+   "MD": 472690,
+   "SC": 464145,
+   "LA": 455865,
+   "MI": 420772,
+   "OH": 412212,
+   "VA": 386564,
+   "MS": 383514,
+   "AZ": 319706,
+   "TN": 306073,
+   "NV": 255743,
+   "MA": 254262,
+   "MO": 219779,
+   "IN": 218675,
+   "WA": 180865,
+   "WI": 148633,
+   "CT": 140922,
+   "CO": 137926,
+   "AR": 135712,
+   "MN": 101626,
+   "OK": 89659,
+   "DE": 84566,
+   "KY": 84067,
+   "PR": 73643,
+   "DC": 65125,
+   "OR": 64778,
+   "": 64464,
+   "UT": 61683,
+   "KS": 48315,
+   "RI": 45194,
+   "IA": 40522,
+   "NM": 39046,
+   "HI": 34738,
+   "NE": 34047,
+   "WV": 23458,
+   "ID": 22119,
+   "NH": 21985,
+   "ME": 14945,
+   "ND": 11851,
+   "AK": 10961,
+   "MT": 10789,
+   "SD": 8227,
+   "WY": 6481,
+   "VT": 6117,
+   "VI": 5328,
+   "AE": 2856,
+   "UNITED STATES MINOR OUTLYING ISLANDS": 1683,
+   "AP": 1535,
+   "GU": 662,
+   "AS": 402,
+   "AA": 167,
+   "MP": 127,
+   "FM": 116,
+   "PW": 53,
+   "MH": 33
+  }
+ },
+ "top_companies": [
+  [
+   "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   5498260
+  ],
+  [
+   "EQUIFAX, INC.",
+   5284059
+  ],
+  [
+   "Experian Information Solutions Inc.",
+   4992295
+  ],
+  [
+   "BANK OF AMERICA, NATIONAL ASSOCIATION",
+   194008
+  ],
+  [
+   "JPMORGAN CHASE & CO.",
+   182683
+  ],
+  [
+   "CAPITAL ONE FINANCIAL CORPORATION",
+   181339
+  ],
+  [
+   "WELLS FARGO & COMPANY",
+   180314
+  ],
+  [
+   "CITIBANK, N.A.",
+   148285
+  ],
+  [
+   "SYNCHRONY FINANCIAL",
+   87989
+  ],
+  [
+   "LEXISNEXIS",
+   78280
+  ],
+  [
+   "Resurgent Capital Services L.P.",
+   76779
+  ],
+  [
+   "Block, Inc.",
+   75048
+  ],
+  [
+   "ENCORE CAPITAL GROUP INC.",
+   72846
+  ],
+  [
+   "Portfolio Recovery Associates, LLC",
+   70677
+  ],
+  [
+   "AMERICAN EXPRESS COMPANY",
+   62910
+  ],
+  [
+   "CBC Companies, Inc.",
+   62565
+  ],
+  [
+   "CL Holdings LLC",
+   61405
+  ],
+  [
+   "U.S. BANCORP",
+   51812
+  ],
+  [
+   "NAVY FEDERAL CREDIT UNION",
+   51709
+  ],
+  [
+   "Bread Financial Holdings, Inc.",
+   51065
+  ],
+  [
+   "Paypal Holdings, Inc",
+   46604
+  ],
+  [
+   "DISCOVER BANK",
+   44503
+  ],
+  [
+   "Navient Solutions, LLC.",
+   43835
+  ],
+  [
+   "TD BANK US HOLDING COMPANY",
+   38926
+  ],
+  [
+   "Ocwen Financial Corporation",
+   38346
+  ],
+  [
+   "Early Warning Services, LLC",
+   38250
+  ],
+  [
+   "PNC Bank N.A.",
+   33544
+  ],
+  [
+   "ALLY FINANCIAL INC.",
+   31752
+  ],
+  [
+   "Chime Financial Inc",
+   31710
+  ],
+  [
+   "MOHELA",
+   31572
+  ],
+  [
+   "CCS Financial Services, Inc.",
+   30588
+  ],
+  [
+   "BARCLAYS BANK DELAWARE",
+   30180
+  ],
+  [
+   "Nelnet, Inc.",
+   28959
+  ],
+  [
+   "I.C. System, Inc.",
+   26768
+  ],
+  [
+   "TRUIST FINANCIAL CORPORATION",
+   26125
+  ],
+  [
+   "National Credit Systems,Inc.",
+   23078
+  ],
+  [
+   "GOLDMAN SACHS BANK USA",
+   22772
+  ],
+  [
+   "TRANSWORLD SYSTEMS INC",
+   22715
+  ],
+  [
+   "Fidelity National Information Services, Inc. (FNIS)",
+   22200
+  ],
+  [
+   "Kriya Capital, LLC",
+   21008
+  ],
+  [
+   "Shellpoint Partners, LLC",
+   20913
+  ],
+  [
+   "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+   20499
+  ],
+  [
+   "Affirm Holdings, Inc",
+   19818
+  ],
+  [
+   "NATIONSTAR MORTGAGE LLC",
+   19296
+  ],
+  [
+   "SANTANDER HOLDINGS USA, INC.",
+   19069
+  ],
+  [
+   "CITIZENS FINANCIAL GROUP, INC.",
+   18720
+  ],
+  [
+   "SELECT PORTFOLIO SERVICING, INC.",
+   16800
+  ],
+  [
+   "AES/PHEAA",
+   16619
+  ],
+  [
+   "FIFTH THIRD FINANCIAL CORPORATION",
+   16575
+  ],
+  [
+   "CAINE & WEINER COMPANY, INC.",
+   16157
+  ]
+ ],
+ "companies_with_lt_10_rows": 4250,
+ "company_variant_groups_top": [
+  [
+   "onemain finance",
+   [
+    [
+     "OneMain Finance Corporation",
+     13305
+    ],
+    [
+     "ONEMAIN FINANCE CORPORATION",
+     300
+    ]
+   ]
+  ],
+  [
+   "credit control",
+   [
+    [
+     "Credit Control, LLC",
+     4688
+    ],
+    [
+     "Credit Control Company, Inc.",
+     19
+    ]
+   ]
+  ],
+  [
+   "seterus",
+   [
+    [
+     "Seterus, Inc.",
+     4486
+    ],
+    [
+     "SETERUS INC",
+     1
+    ]
+   ]
+  ],
+  [
+   "credit solutions",
+   [
+    [
+     "Credit Corp Solutions Inc.",
+     3575
+    ],
+    [
+     "Credit Solutions",
+     24
+    ],
+    [
+     "Credit Solutions LLC",
+     3
+    ]
+   ]
+  ],
+  [
+   "collection management",
+   [
+    [
+     "Collection Management Holdings, LLC",
+     3236
+    ],
+    [
+     "Collection Management Company",
+     96
+    ]
+   ]
+  ],
+  [
+   "first technology federal credit union",
+   [
+    [
+     "FIRST TECHNOLOGY FEDERAL CREDIT UNION",
+     1090
+    ],
+    [
+     "First Technology Federal Credit Union",
+     850
+    ]
+   ]
+  ],
+  [
+   "uscb",
+   [
+    [
+     "USCB, Inc.",
+     733
+    ],
+    [
+     "USCB Corporation",
+     589
+    ]
+   ]
+  ],
+  [
+   "adp",
+   [
+    [
+     "ADP Inc.",
+     993
+    ],
+    [
+     "ADP, LLC",
+     34
+    ]
+   ]
+  ],
+  [
+   "riverwalk financial",
+   [
+    [
+     "Riverwalk Financial Corporation",
+     617
+    ],
+    [
+     "Riverwalk Financial CORPORATION",
+     20
+    ]
+   ]
+  ],
+  [
+   "pendrick capital partners",
+   [
+    [
+     "Pendrick Capital Partners Holding, LLC",
+     315
+    ],
+    [
+     "Pendrick Capital Partners",
+     230
+    ]
+   ]
+  ],
+  [
+   "credit service",
+   [
+    [
+     "Credit Service Company, INC",
+     242
+    ],
+    [
+     "Credit Service Company",
+     116
+    ],
+    [
+     "Credit Service, Inc",
+     34
+    ]
+   ]
+  ],
+  [
+   "global credit union",
+   [
+    [
+     "GLOBAL CREDIT UNION",
+     267
+    ],
+    [
+     "Global Credit Union",
+     41
+    ]
+   ]
+  ],
+  [
+   "receivable solutions",
+   [
+    [
+     "Receivable Solutions, Inc.",
+     223
+    ],
+    [
+     "Receivable Solutions LLC",
+     63
+    ]
+   ]
+  ],
+  [
+   "americash",
+   [
+    [
+     "AmeriCash Holding LLC",
+     221
+    ],
+    [
+     "AMERICASH",
+     16
+    ]
+   ]
+  ],
+  [
+   "flagship financial",
+   [
+    [
+     "FLAGSHIP FINANCIAL GROUP LLC",
+     168
+    ],
+    [
+     "Flagship Financial Group",
+     24
+    ]
+   ]
+  ],
+  [
+   "merchants credit",
+   [
+    [
+     "Merchants Credit Corporation",
+     156
+    ],
+    [
+     "Merchants Credit LLC",
+     12
+    ]
+   ]
+  ],
+  [
+   "independent bank",
+   [
+    [
+     "INDEPENDENT BANK CORP.",
+     108
+    ],
+    [
+     "INDEPENDENT BANK GROUP, INC.",
+     34
+    ]
+   ]
+  ],
+  [
+   "time investment",
+   [
+    [
+     "Time Investment Corporation",
+     105
+    ],
+    [
+     "Time Investment Company, Inc.",
+     35
+    ]
+   ]
+  ],
+  [
+   "towne mortgage",
+   [
+    [
+     "TOWNE MORTGAGE COMPANY",
+     106
+    ],
+    [
+     "TOWNE MORTGAGE, LLC",
+     6
+    ]
+   ]
+  ],
+  [
+   "standard mortgage",
+   [
+    [
+     "STANDARD MORTGAGE CORPORATION",
+     108
+    ],
+    [
+     "Standard Mortgage Group LLC",
+     1
+    ]
+   ]
+  ],
+  [
+   "360 mortgage",
+   [
+    [
+     "360 MORTGAGE GROUP LLC",
+     105
+    ],
+    [
+     "360 Mortgage Inc.",
+     1
+    ]
+   ]
+  ],
+  [
+   "debt management",
+   [
+    [
+     "Debt Management Incorporated",
+     99
+    ],
+    [
+     "Debt Management Holdings LLC",
+     5
+    ]
+   ]
+  ],
+  [
+   "amerifirst financial",
+   [
+    [
+     "AmeriFirst Financial Corporation",
+     55
+    ],
+    [
+     "AMERIFIRST FINANCIAL, INC.",
+     38
+    ]
+   ]
+  ],
+  [
+   "mortgage investors",
+   [
+    [
+     "MORTGAGE INVESTORS CORPORATION",
+     69
+    ],
+    [
+     "MORTGAGE INVESTORS GROUP",
+     14
+    ]
+   ]
+  ],
+  [
+   "southwest collection services",
+   [
+    [
+     "SOUTHWEST COLLECTION SERVICES INC.",
+     61
+    ],
+    [
+     "Southwest Collection Services, LLC",
+     20
+    ]
+   ]
+  ],
+  [
+   "collection bureau",
+   [
+    [
+     "COLLECTION BUREAU INCORPORATED",
+     73
+    ],
+    [
+     "The Collection Bureau Inc.",
+     4
+    ]
+   ]
+  ],
+  [
+   "first mortgage",
+   [
+    [
+     "FIRST MORTGAGE CORPORATION",
+     49
+    ],
+    [
+     "FIRST MORTGAGE COMPANY",
+     26
+    ]
+   ]
+  ],
+  [
+   "national financial",
+   [
+    [
+     "National Financial LLC",
+     63
+    ],
+    [
+     "National Financial Group, Inc",
+     7
+    ]
+   ]
+  ],
+  [
+   "cfm",
+   [
+    [
+     "CFM Group LLC",
+     46
+    ],
+    [
+     "The CFM Group",
+     21
+    ]
+   ]
+  ],
+  [
+   "asset recovery",
+   [
+    [
+     "Asset Recovery Group, Inc.",
+     50
+    ],
+    [
+     "Asset Recovery Inc",
+     13
+    ]
+   ]
+  ],
+  [
+   "credit bureau services",
+   [
+    [
+     "Credit Bureau Services Inc.",
+     30
+    ],
+    [
+     "Credit Bureau Services, LLC",
+     22
+    ]
+   ]
+  ],
+  [
+   "union credit",
+   [
+    [
+     "Union Credit Corporation",
+     44
+    ],
+    [
+     "Union Credit, Inc.",
+     6
+    ]
+   ]
+  ],
+  [
+   "elite financial services",
+   [
+    [
+     "Elite Financial Services, Inc.",
+     46
+    ],
+    [
+     "ELITE FINANCIAL SERVICES INC",
+     1
+    ]
+   ]
+  ],
+  [
+   "cascade collections",
+   [
+    [
+     "Cascade Collections, Inc.",
+     38
+    ],
+    [
+     "Cascade Collections LLC",
+     2
+    ]
+   ]
+  ],
+  [
+   "united mortgage",
+   [
+    [
+     "UNITED MORTGAGE CORP",
+     37
+    ],
+    [
+     "United Mortgage,  LLC",
+     2
+    ]
+   ]
+  ],
+  [
+   "aurora financial",
+   [
+    [
+     "AURORA FINANCIAL GROUP INC",
+     22
+    ],
+    [
+     "Aurora Financial, LLC",
+     14
+    ]
+   ]
+  ],
+  [
+   "financial freedom mortgage",
+   [
+    [
+     "Financial Freedom Mortgage, LLC",
+     30
+    ],
+    [
+     "FINANCIAL FREEDOM MORTGAGE INC",
+     2
+    ]
+   ]
+  ],
+  [
+   "synergy one lending",
+   [
+    [
+     "SYNERGY ONE LENDING, INC.",
+     21
+    ],
+    [
+     "Synergy One Lending, Inc.",
+     10
+    ]
+   ]
+  ],
+  [
+   "receivables management associates",
+   [
+    [
+     "Receivables Management Associates",
+     27
+    ],
+    [
+     "Receivables Management Associates, Inc.",
+     2
+    ]
+   ]
+  ],
+  [
+   "national account services",
+   [
+    [
+     "National Account Services Group, LLC.",
+     16
+    ],
+    [
+     "National Account Services, Inc.",
+     12
+    ]
+   ]
+  ]
+ ],
+ "company_variant_group_count": 63
+}

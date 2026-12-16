@@ -1,0 +1,12 @@
+# downloaded source data: re-downloadable, never commit
+data/
+*.zip
+*.parquet
+# secrets
+.env
+*.json.key
+service-account*.json
+# python
+__pycache__/
+.venv/
+.pytest_cache/
