@@ -1,7 +1,9 @@
 # downloaded source data: re-downloadable, never commit
-data/
+/data/
 *.zip
 *.parquet
+# ...except the small derived aggregate that backs results/ and the local API (2.8 MB)
+!results/data/agg_company_product_week.parquet
 # secrets
 .env
 *.json.key

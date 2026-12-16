@@ -35,6 +35,11 @@ class Settings(BaseSettings):
     completeness_lag_days: int = Field(default=21, ge=0, le=90)
 
     data_dir: str = "/opt/airflow/data"
+    seeds_dir: str = ""  # empty = <repo>/seeds locally, /opt/complaintradar/seeds in the image
+
+    # Weekly summary (LangChain). Empty key = template only, no LLM call.
+    llm_model: str = "claude-opus-5-5"
+    anthropic_api_key: str = Field(default="", repr=False)
 
     @field_validator("bq_dataset_prefix")
     @classmethod

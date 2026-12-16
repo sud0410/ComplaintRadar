@@ -1,0 +1,19 @@
+action_date,company,product_groups,split,detected,n_alerts_in_window,first_alert_date,lead_days,url,wow_detected,wow_lead_days
+2015-07-21,"CITIBANK, N.A.",Credit card,tune,False,0,,,https://www.consumerfinance.gov/enforcement/actions/citi-credit-card-add-ons/,True,183.0
+2015-09-09,ENCORE CAPITAL GROUP INC.,Debt collection,tune,False,0,,,https://www.consumerfinance.gov/enforcement/actions/encore/,True,352.0
+2015-09-09,"Portfolio Recovery Associates, LLC",Debt collection,tune,False,0,,,https://www.consumerfinance.gov/enforcement/actions/portfolio-recovery-associates/,True,261.0
+2016-09-08,WELLS FARGO & COMPANY,Checking or savings account;Credit card,tune,False,0,,,https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-2016/,True,59.0
+2017-01-03,"EQUIFAX, INC.",Credit reporting,tune,False,0,,,https://www.consumerfinance.gov/enforcement/actions/equifax-inc-and-equifax-consumer-services-llc/,False,
+2017-01-18,"Navient Solutions, LLC.",Student loan;Debt collection,tune,True,1,2016-02-15,338.0,https://www.consumerfinance.gov/enforcement/actions/navient-corporation-navient-solutions-inc-and-pioneer-credit-recovery-inc/,True,359.0
+2017-04-20,Ocwen Financial Corporation,Mortgage,tune,False,0,,,https://www.consumerfinance.gov/enforcement/actions/ocwen-financial-corporation-ocwen-mortgage-servicing-inc-and-ocwen-loan-servicing-llc/,False,
+2019-01-25,"ENOVA INTERNATIONAL, INC.",Payday or personal loan,tune,False,0,,,https://www.consumerfinance.gov/enforcement/actions/enova-international-inc/,False,
+2020-09-08,ENCORE CAPITAL GROUP INC.,Debt collection,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/encore-capital-group-et-al/,True,232.0
+2020-12-07,NATIONSTAR MORTGAGE LLC,Mortgage,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/nationstar-mortgage-llc-dba-mr-cooper/,False,
+2020-12-22,Santander Consumer USA Holdings Inc.,Vehicle loan or lease,test,True,1,2020-07-20,155.0,https://www.consumerfinance.gov/enforcement/actions/santander-consumer-usa-inc-2020/,True,197.0
+2022-03-30,EdFinancial Services,Student loan,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/edfinancial-services/,False,
+2023-01-04,CREDIT ACCEPTANCE CORPORATION,Vehicle loan or lease,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/credit-acceptance-corporation/,False,
+2023-03-23,"Portfolio Recovery Associates, LLC",Debt collection,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/portfolio-recovery-associates-llc/,True,290.0
+2024-11-07,NAVY FEDERAL CREDIT UNION,Checking or savings account,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/navy-federal-credit-union-overdraft-2024/,True,325.0
+2024-12-06,Comerica,Prepaid card,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/comerica-bank/,False,
+2025-01-07,Experian Information Solutions Inc.,Credit reporting,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/experian-information-solutions-inc/,False,
+2025-01-14,CAPITAL ONE FINANCIAL CORPORATION,Checking or savings account,test,False,0,,,https://www.consumerfinance.gov/enforcement/actions/capital-one-national-association-and-capital-one-financial-corporation/,True,337.0

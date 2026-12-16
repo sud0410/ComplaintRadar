@@ -1,0 +1,122 @@
+{
+  "file_date": "2026-12-15",
+  "last_complete_week_start": "2026-11-16",
+  "config": {
+    "publication_delay_days": "15",
+    "lookback_days": "365",
+    "tune_start": "2013-01-01",
+    "tune_end": "2019-12-31",
+    "test_start": "2020-01-01",
+    "test_end": "2025-06-30",
+    "alert_budget_per_week": "20.0"
+  },
+  "chosen_volume_params": {
+    "baseline_weeks": 26,
+    "min_history_weeks": 13,
+    "min_volume": 20,
+    "z_threshold": 4.0,
+    "min_ratio": 1.5,
+    "product_adjust": true,
+    "model_version": "volume-v1"
+  },
+  "chosen_wow_params": {
+    "min_volume": 20,
+    "min_ratio": 1.5
+  },
+  "robust_z": {
+    "tune": {
+      "actions": 8,
+      "detected": 1,
+      "detection_rate": 0.125,
+      "chance_detection_rate": 0.209,
+      "median_lead_days": 338.0,
+      "alerts": 206,
+      "alerts_per_week": 0.56,
+      "alerts_without_listed_action": 205,
+      "share_alerts_without_listed_action": 0.9951
+    },
+    "test": {
+      "actions": 10,
+      "detected": 1,
+      "detection_rate": 0.1,
+      "chance_detection_rate": 0.239,
+      "median_lead_days": 155.0,
+      "alerts": 619,
+      "alerts_per_week": 2.16,
+      "alerts_without_listed_action": 618,
+      "share_alerts_without_listed_action": 0.9984
+    }
+  },
+  "robust_z_without_product_adjustment": {
+    "tune": {
+      "actions": 8,
+      "detected": 1,
+      "detection_rate": 0.125,
+      "chance_detection_rate": 0.324,
+      "median_lead_days": 303.0,
+      "alerts": 315,
+      "alerts_per_week": 0.86,
+      "alerts_without_listed_action": 308,
+      "share_alerts_without_listed_action": 0.9778
+    },
+    "test": {
+      "actions": 10,
+      "detected": 2,
+      "detection_rate": 0.2,
+      "chance_detection_rate": 0.333,
+      "median_lead_days": 249.5,
+      "alerts": 1038,
+      "alerts_per_week": 3.62,
+      "alerts_without_listed_action": 1031,
+      "share_alerts_without_listed_action": 0.9933
+    }
+  },
+  "week_over_week": {
+    "tune": {
+      "actions": 8,
+      "detected": 5,
+      "detection_rate": 0.625,
+      "chance_detection_rate": 0.784,
+      "median_lead_days": 261.0,
+      "alerts": 1284,
+      "alerts_per_week": 3.52,
+      "alerts_without_listed_action": 1268,
+      "share_alerts_without_listed_action": 0.9875
+    },
+    "test": {
+      "actions": 10,
+      "detected": 5,
+      "detection_rate": 0.5,
+      "chance_detection_rate": 0.613,
+      "median_lead_days": 290.0,
+      "alerts": 2575,
+      "alerts_per_week": 8.98,
+      "alerts_without_listed_action": 2560,
+      "share_alerts_without_listed_action": 0.9942
+    }
+  },
+  "robust_z_delay_21_days": {
+    "tune": {
+      "actions": 8,
+      "detected": 1,
+      "detection_rate": 0.125,
+      "chance_detection_rate": 0.206,
+      "median_lead_days": 332.0,
+      "alerts": 206,
+      "alerts_per_week": 0.56,
+      "alerts_without_listed_action": 205,
+      "share_alerts_without_listed_action": 0.9951
+    },
+    "test": {
+      "actions": 10,
+      "detected": 1,
+      "detection_rate": 0.1,
+      "chance_detection_rate": 0.239,
+      "median_lead_days": 149.0,
+      "alerts": 617,
+      "alerts_per_week": 2.15,
+      "alerts_without_listed_action": 616,
+      "share_alerts_without_listed_action": 0.9984
+    }
+  }
+}

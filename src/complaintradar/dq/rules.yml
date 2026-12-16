@@ -1,0 +1,107 @@
+# Data-quality rules. Each rule yields ONE number ("observed"); it passes if observed <= max.
+#   severity: error -> fails the quality gate (DAG stops before marts)
+#             warn  -> recorded in ops.dq_results and logged; DAG continues
+# `where` scopes the scan (cheaper and relevant): @window_start / @run_date are query params.
+# Thresholds come from the Phase 1 profile (docs/phase1_exploration.md).
+
+rules:
+  - id: staging_complaint_id_unique
+    type: unique
+    table: staging.complaints
+    column: complaint_id
+    severity: error
+    max: 0
+
+  - id: staging_company_not_null
+    type: null_rate
+    table: staging.complaints
+    column: company
+    where: date_received >= @window_start
+    severity: error
+    max: 0
+
+  - id: staging_sub_issue_null_rate
+    type: null_rate
+    table: staging.complaints
+    column: sub_issue
+    where: date_received >= @window_start
+    severity: warn
+    max: 0.10          # 4.8% over full history
+
+  - id: staging_company_response_values
+    type: accepted_values
+    table: staging.complaints
+    column: company_response
+    values: [Closed with explanation, Closed with non-monetary relief, In progress, Closed with monetary relief,
+             Untimely response, Closed without relief, Closed, Closed with relief]
+    where: date_received >= @window_start
+    severity: error
+    max: 0
+
+  - id: staging_submitted_via_values
+    type: accepted_values
+    table: staging.complaints
+    column: submitted_via
+    values: [Web, Referral, Phone, Postal mail, Fax, Email]
+    where: date_received >= @window_start
+    severity: warn
+    max: 0
+
+  - id: staging_product_mapped
+    type: accepted_values
+    table: staging.complaints
+    column: product_group
+    values: [Checking or savings account, Credit card, Credit reporting, Debt collection, Debt or credit management,
+             Money transfer or virtual currency, Mortgage, Payday or personal loan, Prepaid card, Student loan,
+             Vehicle loan or lease]
+    where: date_received >= @window_start
+    severity: warn     # a new CFPB product name lands as 'Unmapped' -> update seeds/product_map.csv
+    max: 0
+
+  - id: staging_freshness
+    type: freshness
+    table: staging.complaints
+    column: last_changed_at
+    severity: error
+    max: 48            # hours since staging last changed
+
+  - id: staging_row_count_drift
+    type: row_count_drift
+    table: staging.complaints
+    column: date_received
+    lag_days: 21       # compare complete weeks only (counts fill in for ~21 days)
+    severity: warn
+    max: 0.5           # |last week - avg of 4 prior weeks| / avg
+
+  - id: staging_sent_not_before_received
+    type: date_order
+    table: staging.complaints
+    earlier: date_received
+    later: date_sent
+    where: date_received >= @window_start
+    severity: warn     # real source quirk: 0.035% of rows; error only if it explodes
+    max: 0.005
+
+  - id: staging_sent_before_received_spike
+    type: date_order
+    table: staging.complaints
+    earlier: date_received
+    later: date_sent
+    where: date_received >= @window_start
+    severity: error
+    max: 0.05
+
+  - id: fact_complaint_id_unique
+    type: unique
+    table: marts.fact_complaint
+    column: complaint_id
+    severity: error
+    max: 0
+
+  - id: alert_id_unique
+    type: unique
+    table: marts.fact_alert
+    column: alert_id
+    severity: error
+    max: 0
+    allow_empty: true

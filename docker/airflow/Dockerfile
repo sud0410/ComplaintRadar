@@ -11,8 +11,9 @@ ENV CONSTRAINTS_URL="https://raw.githubusercontent.com/apache/airflow/constraint
 
 COPY --chown=airflow:root pyproject.toml README.md LICENSE /opt/complaintradar/
 COPY --chown=airflow:root src /opt/complaintradar/src
+COPY --chown=airflow:root seeds /opt/complaintradar/seeds
 
 RUN pip install --no-cache-dir \
         "apache-airflow==${AIRFLOW_VERSION}" \
-        /opt/complaintradar \
+        "/opt/complaintradar[summary]" \
         --constraint "${CONSTRAINTS_URL}"

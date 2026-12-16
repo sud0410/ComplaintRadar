@@ -1,0 +1,33 @@
+product,sub_product,product_group,note
+Credit reporting or other personal consumer reports,*,Credit reporting,taxonomy from 2023-08-21
+"Credit reporting, credit repair services, or other personal consumer reports",*,Credit reporting,taxonomy 2017-04-24 to 2023-08-21
+"Credit reporting, credit repair services, or other personal consumer reports",Credit repair services,Debt or credit management,credit repair moved to Debt or credit management in 2023
+Credit reporting,*,Credit reporting,taxonomy before 2017-04-24
+Debt collection,*,Debt collection,
+Debt or credit management,*,Debt or credit management,
+Credit card,*,Credit card,
+Credit card or prepaid card,*,Credit card,2017-2023 combined product
+Credit card or prepaid card,Government benefit card,Prepaid card,split combined product by sub-product
+Credit card or prepaid card,General-purpose prepaid card,Prepaid card,
+Credit card or prepaid card,Gift card,Prepaid card,
+Credit card or prepaid card,Payroll card,Prepaid card,
+Credit card or prepaid card,Student prepaid card,Prepaid card,
+Prepaid card,*,Prepaid card,
+Checking or savings account,*,Checking or savings account,
+Bank account or service,*,Checking or savings account,taxonomy before 2017-04-24
+Mortgage,*,Mortgage,
+Student loan,*,Student loan,
+Vehicle loan or lease,*,Vehicle loan or lease,
+Consumer Loan,*,Payday or personal loan,taxonomy before 2017-04-24
+Consumer Loan,Vehicle loan,Vehicle loan or lease,
+Consumer Loan,Vehicle lease,Vehicle loan or lease,
+"Payday loan, title loan, personal loan, or advance loan",*,Payday or personal loan,
+"Payday loan, title loan, or personal loan",*,Payday or personal loan,
+Payday loan,*,Payday or personal loan,
+"Money transfer, virtual currency, or money service",*,Money transfer or virtual currency,
+"Money transfer, virtual currency, or money service",Debt settlement,Debt or credit management,align with current taxonomy
+Money transfers,*,Money transfer or virtual currency,
+Virtual currency,*,Money transfer or virtual currency,
+Other financial service,*,Money transfer or virtual currency,check cashing / money orders / FX
+Other financial service,Debt settlement,Debt or credit management,
+Other financial service,Credit repair,Debt or credit management,

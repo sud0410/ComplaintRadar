@@ -31,6 +31,7 @@ x-airflow-common: &airflow-common
     - ./dags:/opt/airflow/dags
     - ./logs:/opt/airflow/logs
     - ./src:/opt/complaintradar/src:ro
+    - ./seeds:/opt/complaintradar/seeds:ro
     - ./data:/opt/airflow/data
     # Key file lives OUTSIDE the repo; mounted read-only.
     - ${GCP_SA_KEY_PATH:?set GCP_SA_KEY_PATH in .env}:/opt/airflow/secrets/gcp-sa.json:ro

@@ -32,7 +32,8 @@ class QueryJobLike(Protocol):
 
 
 class ClientLike(Protocol):
-    def query(self, query: str, job_config: Any = ...) -> QueryJobLike: ...
+    # Loose on purpose: the real Client.query has many optional arguments; we only rely on these two.
+    def query(self, query: str, *args: Any, **kwargs: Any) -> Any: ...
 
 
 def resolve_cap(requested: int | None, settings: Settings) -> int:
@@ -80,7 +81,7 @@ def run_query(
     config = build_job_config(
         max_bytes_billed=max_bytes_billed, params=params, labels=labels, settings=settings
     )
-    job = client.query(sql, job_config=config)
+    job: QueryJobLike = client.query(sql, job_config=config)
     job.result()
     log.info(
         "bq query done",
